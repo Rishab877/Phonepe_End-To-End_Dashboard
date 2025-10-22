@@ -1,47 +1,50 @@
-Project README
+Power BI Dashboard Project
+Overview
 
-Project Overview
-
-This project features an interactive Power BI dashboard designed to provide insightful analytics and data-driven decision-making support. It showcases key performance metrics through clean, visually engaging reports that make complex data easy to understand.
+I developed this interactive Power BI dashboard to deliver meaningful insights through visually engaging and easy-to-navigate reports. The project focuses on presenting data in a structured, insightful, and decision-oriented manner.
 
 Live Dashboard
 
-Access the live Power BI dashboard here:
-https://app.powerbi.com/view?r=eyJrIjoiMGVhMDExOTEtNThmMi00MDViLTg5MWUtODBiZTJlZDc5N2Q0IiwidCI6IjcwZjhlOGEzLThhN2EtNDA1Zi05MDVmLTIwZDU3ODM0ZTM1MiJ9 
+Access the live interactive report here:
+https://app.powerbi.com/view?r=eyJrIjoiMGVhMDExOTEtNThmMi00MDViLTg5MWUtODBiZTJlZDc5N2Q0IiwidCI6IjcwZjhlOGEzLThhN2EtNDA1Zi05MDVmLTIwZDU3ODM0ZTM1MiJ9
 
 Key Features
 
-Interactive visuals with filters and slicers
+Interactive visuals with slicers and filters
 
-Dynamic DAX-based calculations for key insights
+DAX-based dynamic metrics and calculations
 
-User-friendly navigation and clean visual layout
+Clean and responsive visual layout
 
-Data-driven decision-support metrics
+Multi-page navigation for category-wise insights
 
-Ready for sharing and collaboration
+Optimized for data-driven decision making
 
 Technology Stack
 
-Power BI – for data visualization and dashboard design
+Power BI – Data visualization and dashboard creation
 
-DAX – for custom metrics and data modeling
+DAX (Data Analysis Expressions) – For custom measures and KPIs
 
-Data Sources – integrated from CSV/Excel files and cleaned for consistency
+Data Sources – CSV / Excel datasets (cleaned and preprocessed)
 
 Getting Started
 
-Open the Power BI dashboard link
+Open the dashboard link
 .
 
-Use slicers and filters to explore different data views.
+Explore insights using filters and slicers.
 
-Navigate across pages to view insights by category or time period.
+Navigate between pages for different analytical views.
 
 Deployment
 
-The dashboard is hosted on Power BI Service.
+Hosted on Power BI Service.
 
-To modify or extend it, open the .pbix file in Power BI Desktop, update data sources, and republish.
+To modify or extend:
 
-Set proper access permissions before sharing with others.
+Open the .pbix file in Power BI Desktop.
+
+Update data connections and refresh visuals.
+
+Republish to Power BI Service after validation.
